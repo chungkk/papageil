@@ -1,0 +1,182 @@
+/* Dictation Page Styles */
+
+.container {
+  min-height: 100vh;
+  background: #0f0f0f;
+  color: white;
+  padding: 2rem;
+}
+
+.loading {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0f0f0f;
+}
+
+.error {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0f0f0f;
+}
+
+.errorContent {
+  text-align: center;
+  max-width: 400px;
+}
+
+.errorText {
+  color: #ef4444;
+  font-size: 1.125rem;
+  margin-bottom: 1rem;
+}
+
+.backLink {
+  color: #3b82f6;
+  text-decoration: none;
+}
+
+.backLink:hover {
+  text-decoration: underline;
+}
+
+.header {
+  margin-bottom: 1.5rem;
+}
+
+.lessonInfo {
+  background: #1a1a1a;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+}
+
+.lessonDetails {
+  margin-bottom: 1rem;
+}
+
+.lessonTitle {
+  font-size: 1.875rem;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 0.5rem;
+}
+
+.lessonDescription {
+  color: #9ca3af;
+}
+
+.lessonMeta {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.levelBadge {
+  background: #3b82f6;
+  color: white;
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+}
+
+.modeBadge {
+  background: #f59e0b;
+  color: white;
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+}
+
+.content {
+  /* Dictation-specific styles */
+}
+
+/* Dictation Mode Components */
+.dictationPlayer {
+  background: #1a1a1a;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.dictationControls {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.dictationButton {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.dictationButton:hover {
+  background: #2563eb;
+}
+
+.dictationTranscript {
+  background: #1a1a1a;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+}
+
+.dictationText {
+  color: #e5e7eb;
+  line-height: 1.6;
+  font-size: 1.125rem;
+  margin-bottom: 1rem;
+}
+
+.dictationInput {
+  width: 100%;
+  padding: 1rem;
+  background: #2a2a2a;
+  border: 2px solid #374151;
+  border-radius: 0.5rem;
+  color: white;
+  font-size: 1.125rem;
+  resize: vertical;
+  min-height: 120px;
+}
+
+.dictationInput:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+.dictationFeedback {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 0.5rem;
+}
+
+.dictationCorrect {
+  background: #10b981;
+  color: white;
+}
+
+.dictationIncorrect {
+  background: #ef4444;
+  color: white;
+}
+
+.dictationPartial {
+  background: #f59e0b;
+  color: white;
+}

@@ -1,0 +1,390 @@
+/* Index Page Styles */
+
+.page {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #1b2a67 0%, #0b0c1d 45%, #050412 100%);
+  color: #f5f5ff;
+  padding: 2rem 1.5rem 4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.announcementBar {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  background: linear-gradient(90deg, #2b9df5, #5c64ff);
+  border-radius: 999px;
+  padding: 0.85rem 1.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  font-weight: 600;
+  box-shadow: 0 20px 40px rgba(43, 157, 245, 0.35);
+}
+
+.storeButton {
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  padding: 0.45rem 1.25rem;
+  border-radius: 999px;
+  font-weight: 600;
+  transition: background 0.2s ease, transform 0.2s ease;
+  font-size: 0.9rem;
+}
+
+.storeButton:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: translateY(-1px);
+}
+
+.hero {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 2.5rem;
+  border-radius: 32px;
+  background: rgba(8, 11, 33, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 25px 60px rgba(3, 6, 18, 0.75);
+}
+
+.heroTabs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.heroTab {
+  background: rgba(6, 13, 38, 0.9);
+  border-radius: 24px;
+  padding: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.heroTabClickable {
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.heroTabClickable:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.heroTabAccent {
+  background: linear-gradient(120deg, #2333ff, #4f9bff);
+  color: #f4f8ff;
+  box-shadow: 0 25px 45px rgba(63, 136, 255, 0.4);
+}
+
+.heroTabTitle {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+}
+
+.heroTabText {
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.45;
+  font-size: 0.95rem;
+}
+
+.modesSection,
+.topicsSection,
+.lessonsSection,
+.levelSection,
+.appPromo {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.modesSection,
+.topicsSection,
+.levelSection,
+.lessonsSection {
+  background: rgba(8, 11, 33, 0.85);
+  border-radius: 28px;
+  padding: 2rem;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+}
+
+.sectionHeading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.sectionEyebrow {
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  color: #91a2ff;
+  margin-bottom: 0.35rem;
+}
+
+.sectionTitle {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.sectionSubtitle {
+  color: #9bb3ff;
+  font-size: 1rem;
+  margin-left: 0.35rem;
+}
+
+.viewAllButton {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+  padding: 0.6rem 1.5rem;
+  color: #f5f5ff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.viewAllButton:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.modesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.modeCard {
+  background: rgba(18, 22, 51, 0.9);
+  border-radius: 24px;
+  padding: 1.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.modeIcon {
+  width: 52px;
+  height: 52px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+}
+
+.modeTitle {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+.modeDescription {
+  color: #c7d0ff;
+  font-size: 0.95rem;
+}
+
+.levelSection {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.levelHeader {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.levelHint {
+  color: #a9b6ff;
+  font-size: 0.9rem;
+}
+
+.levelFilters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.levelButtonActive,
+.levelButtonInactive {
+  padding: 0.65rem 1.4rem;
+  border-radius: 999px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.levelButtonActive {
+  background: linear-gradient(120deg, #6ae4ff, #5f6bff);
+  color: #050516;
+  box-shadow: 0 10px 25px rgba(106, 228, 255, 0.3);
+}
+
+.levelButtonInactive {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: transparent;
+  color: #d4d8ff;
+}
+
+.levelButtonInactive:hover {
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.adminButton {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.4rem;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(120deg, #fbbf24, #f97316);
+  color: #1c0a00;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.adminButton:hover {
+  transform: translateY(-2px);
+}
+
+.topicChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.topicChip {
+  padding: 0.5rem 1.2rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.03);
+  font-size: 0.9rem;
+  color: #e0e4ff;
+}
+
+.lessonsSection {
+  padding-bottom: 2.5rem;
+}
+
+.categorySection {
+  margin-bottom: 2rem;
+}
+
+.categoryTitle {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 1rem;
+}
+
+.lessonsGrid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.5rem;
+}
+
+.loading,
+.noLessons {
+  min-height: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.noLessonsText {
+  color: #9ba4c7;
+  font-size: 1rem;
+}
+
+.appPromo {
+  margin-top: 1rem;
+  background: linear-gradient(120deg, #101b48, #1b94ff);
+  border-radius: 28px;
+  padding: 2rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 25px 60px rgba(21, 66, 141, 0.5);
+}
+
+.appPromoContent {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.appPromoTitle {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.appPromoText {
+  max-width: 45ch;
+  color: #d7e6ff;
+}
+
+@media (max-width: 768px) {
+  .hero,
+  .modesSection,
+  .topicsSection,
+  .lessonsSection,
+  .levelSection,
+  .appPromo {
+    padding: 1.5rem;
+  }
+
+  .announcementBar {
+    flex-direction: column;
+  }
+
+  .levelHeader,
+  .sectionHeading,
+  .appPromoContent {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .heroTitle {
+    font-size: 1.9rem;
+  }
+
+  .heroActions {
+    flex-direction: column;
+  }
+
+  .levelFilters {
+    flex-direction: column;
+  }
+
+  .lessonsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .lessonsGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
